@@ -599,8 +599,8 @@ window.SITE_DATA = {
         { name: { zh: "Jason 老师", en: "Teacher Jason" }, image: "assets/images/teachers/secondary-jason-2026.jpg" },
         { name: { zh: "Gavin 老师", en: "Teacher Gavin" }, image: "assets/images/teachers/secondary-gavin-2026.jpeg" },
         { name: { zh: "Darren 老师", en: "Teacher Darren" }, image: "assets/images/teachers/secondary-darren-2026.png" },
-        { name: { zh: "Ivan 老师", en: "Teacher Ivan" }, image: "assets/images/teachers/secondary-ivan-2026.jpg" },
-        { name: { zh: "许老师", en: "Teacher Xu" }, image: "assets/images/teachers/secondary-xu-2026.png" },
+        { name: { zh: "Ivan 老师", en: "Teacher Ivan" }, image: "assets/images/teachers/secondary-ivan-2026-new.jpg" },
+        { name: { zh: "许老师", en: "Teacher Xu" }, image: "assets/images/teachers/secondary-xu-2026-new.jpg" },
         { name: { zh: "Mico 老师", en: "Teacher Mico" }, image: "assets/images/teachers/secondary-mico-2026.jpeg" },
         { name: { zh: "谢老师", en: "Teacher Xie" }, image: "assets/images/teachers/secondary-xie-2026.png" }
       ]
