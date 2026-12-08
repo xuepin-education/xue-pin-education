@@ -346,14 +346,37 @@ h3 {
   margin-top: 34px;
 }
 
+.hero-overview {
+  grid-column: 1 / -1;
+  min-width: 0;
+  text-align: center;
+}
+
+.hero-intro-link {
+  max-width: 100%;
+  min-height: 52px;
+  margin-top: clamp(20px, 4vw, 32px);
+  padding-block: 8px;
+}
+
+.hero-intro-link:focus-visible {
+  outline: 2px solid var(--brand-dark);
+  outline-offset: 4px;
+}
+
+.hero-intro-play {
+  flex-shrink: 0;
+  font-size: 0.85em;
+}
+
 .hero-stats {
   display: grid;
-  grid-column: 1 / -1;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 14px;
   width: 100%;
   padding-top: 30px;
   border-top: 1px solid rgba(197, 154, 69, 0.34);
+  text-align: left;
 }
 
 .stat-item {

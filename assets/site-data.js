@@ -193,7 +193,8 @@ window.SITE_DATA = {
           zh: "以专业教学、优质资料与持续陪伴，帮助每个孩子建立扎实能力、自律品格与面对未来的信心。",
           en: "Through professional teaching, quality learning resources and consistent guidance, we help every child build strong skills, self-discipline and confidence for the future."
         },
-        research: { zh: "研究考试 25 年", en: "25 Years of Exam Research" }
+        research: { zh: "研究考试 25 年", en: "25 Years of Exam Research" },
+        introVideo: { zh: "1分钟带你了解学品", en: "Get to Know XP Education in 1 Minute" }
       },
       trust: {
         eyebrow: { zh: "为什么选择学品", en: "Why Choose XP Education" },
