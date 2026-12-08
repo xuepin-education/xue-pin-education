@@ -352,19 +352,19 @@ h3 {
   text-align: center;
 }
 
-.hero-intro-link {
+.intro-video-link {
   max-width: 100%;
   min-height: 52px;
   margin-top: clamp(20px, 4vw, 32px);
   padding-block: 8px;
 }
 
-.hero-intro-link:focus-visible {
+.intro-video-link:focus-visible {
   outline: 2px solid var(--brand-dark);
   outline-offset: 4px;
 }
 
-.hero-intro-play {
+.intro-video-play {
   flex-shrink: 0;
   font-size: 0.85em;
 }

@@ -240,7 +240,8 @@ window.SITE_DATA = {
         lede: {
           zh: "从学校载送、营养餐食到功课辅导与每日学习报告，每一个环节都有老师持续跟进，让孩子安心学习，也让家长清楚掌握成长进度。",
           en: "From school pickup and nutritious meals to homework guidance and daily learning reports, our teachers follow every step so children can learn with confidence and parents can stay informed."
-        }
+        },
+        introVideo: { zh: "1分钟带你了解托育班", en: "Get to Know Our Daycare in 1 Minute" }
       },
     },
     teachersPage: {
