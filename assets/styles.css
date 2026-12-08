@@ -617,63 +617,75 @@ h3 {
 }
 
 .trust-spotlight {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(360px, 0.9fr);
-  gap: 56px;
-  align-items: center;
-  max-width: 1420px;
+  max-width: 880px;
   margin: 0 auto;
+  padding: clamp(20px, 6vw, 64px);
+  border: 1px solid rgba(242, 223, 173, 0.32);
+  border-radius: clamp(20px, 5vw, 48px);
+  background: linear-gradient(150deg, #69131b, #451017);
 }
 
 .trust-trophy-story {
-  position: relative;
   display: grid;
-  grid-template-columns: minmax(220px, 0.82fr) minmax(300px, 1.18fr);
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  column-gap: clamp(10px, 3vw, 28px);
   align-items: center;
-  min-height: 610px;
-}
-
-.trust-trophy-copy {
-  position: relative;
-  z-index: 2;
+  font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
 .trust-award-kicker {
-  display: block;
-  margin-bottom: 22px;
-  color: #f0cf83;
-  font-family: Arial, sans-serif;
-  font-size: 14px;
+  grid-column: 1 / -1;
+  margin-bottom: clamp(16px, 3vw, 34px);
+  color: var(--accent-soft);
+  font-size: clamp(12px, 2.2vw, 18px);
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.trust-trophy-headline {
+  font-size: clamp(21px, 5.25vw, 60px);
   font-weight: 800;
-  letter-spacing: 0;
+  line-height: 1.18;
 }
 
-.trust-trophy-copy h3 {
-  font-size: 56px;
-  line-height: 1.12;
+.trust-trophy-headline > * {
+  display: block;
 }
 
-.trust-trophy-copy h3::first-line {
-  color: var(--white);
+.trust-trophy-headline strong {
+  color: var(--accent-soft);
 }
 
-.trust-trophy-copy p {
-  margin-top: 30px;
-  color: rgba(255, 255, 255, 0.72);
-  font-size: 17px;
+html[lang="en"] .trust-trophy-headline {
+  font-size: clamp(16px, 4.1vw, 48px);
+}
+
+.trust-trophy-description {
+  grid-column: 1 / -1;
+  margin-top: clamp(18px, 4vw, 36px);
+  color: rgba(255, 255, 255, 0.83);
+  font-size: clamp(16px, 2.3vw, 21px);
 }
 
 .trust-trophy-image {
-  position: relative;
-  z-index: 1;
   width: 100%;
-  max-height: 620px;
+  max-height: 330px;
   object-fit: contain;
-  filter: drop-shadow(0 24px 24px rgba(31, 0, 4, 0.42));
+  filter: drop-shadow(0 14px 18px rgba(31, 0, 4, 0.36));
 }
 
 .trust-carousel {
   min-width: 0;
+  margin-top: clamp(28px, 6vw, 60px);
+  padding-top: clamp(20px, 4vw, 36px);
+  border-top: 1px solid rgba(242, 223, 173, 0.55);
+}
+
+.trust-archive-title {
+  margin-bottom: 16px;
+  color: var(--accent-soft);
+  font-size: clamp(18px, 3vw, 26px);
 }
 
 .trust-slides {
@@ -748,61 +760,70 @@ h3 {
 
 .trust-awards {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-  max-width: 1420px;
-  margin: 60px auto 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(8px, 2vw, 18px);
+  margin-top: clamp(20px, 5vw, 48px);
 }
 
 .trust-award-card {
-  display: grid;
-  grid-template-columns: 150px minmax(0, 1fr);
-  gap: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   align-items: center;
-  min-height: 220px;
-  padding: 26px;
-  border: 1px solid rgba(240, 207, 131, 0.48);
-  border-radius: 8px;
+  gap: clamp(6px, 1.4vw, 14px);
+  min-width: 0;
+  min-height: clamp(134px, 24vw, 264px);
+  padding: clamp(8px, 2.4vw, 24px);
+  border: 1px solid var(--accent-soft);
+  border-radius: 4px;
   color: var(--ink);
-  background: #fffaf0;
+  background: #fffdf8;
+  text-align: center;
+}
+
+.trust-award-card-detail {
+  outline: 1px solid rgba(111, 11, 19, 0.55);
+  outline-offset: -5px;
 }
 
 .trust-award-logo {
   display: grid;
   place-items: center;
-  width: 150px;
-  height: 132px;
-}
-
-.trust-award-logo-top {
-  transform: translateY(-20px);
+  width: min(100%, 220px);
+  height: clamp(62px, 15vw, 145px);
 }
 
 .trust-award-logo img {
   width: 100%;
   height: 100%;
+  min-height: 0;
   object-fit: contain;
+}
+
+.trust-award-card:not(.trust-award-card-detail) .trust-award-logo {
+  height: clamp(84px, 19vw, 180px);
 }
 
 .trust-award-copy span {
   display: block;
   color: var(--brand);
   font-family: Arial, sans-serif;
-  font-size: 12px;
+  font-size: clamp(11px, 1.7vw, 14px);
   font-weight: 800;
-  letter-spacing: 0;
+  letter-spacing: 0.04em;
 }
 
 .trust-award-copy h3 {
-  margin-top: 10px;
-  font-size: 24px;
+  margin-top: 4px;
+  color: var(--brand-dark);
+  font-size: clamp(15px, 2.7vw, 24px);
   line-height: 1.3;
 }
 
 .trust-award-copy p {
-  margin-top: 10px;
+  margin-top: 4px;
   color: var(--muted);
-  font-size: 15px;
+  font-size: clamp(13px, 1.8vw, 16px);
 }
 
 .feature-card p,
@@ -2154,28 +2175,6 @@ body[data-page="courses"] .page-hero h1 {
     grid-template-columns: 1fr;
   }
 
-  .trust-spotlight {
-    gap: 32px;
-  }
-
-  .trust-trophy-story {
-    grid-template-columns: minmax(190px, 0.8fr) minmax(250px, 1.2fr);
-  }
-
-  .trust-trophy-copy h3 {
-    font-size: 46px;
-  }
-
-  .trust-award-card {
-    grid-template-columns: 110px minmax(0, 1fr);
-    padding: 22px;
-  }
-
-  .trust-award-logo {
-    width: 110px;
-    height: 110px;
-  }
-
 }
 
 @media (max-width: 900px) {
@@ -2223,25 +2222,11 @@ body[data-page="courses"] .page-hero h1 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .trust-spotlight {
-    grid-template-columns: 1fr;
-    max-width: 720px;
-  }
-
-  .trust-trophy-story {
-    min-height: 0;
-  }
-
   .trust-slides,
   .trust-slide-track,
   .trust-slide {
     min-height: 0;
     height: 720px;
-  }
-
-  .trust-awards {
-    grid-template-columns: 1fr;
-    max-width: 720px;
   }
 
   .promise-showcase {
@@ -2428,50 +2413,10 @@ body[data-page="courses"] .page-hero h1 {
     font-size: 16px;
   }
 
-  .trust-trophy-story {
-    grid-template-columns: 1fr;
-    text-align: center;
-  }
-
-  .trust-trophy-copy h3 {
-    font-size: 40px;
-  }
-
-  .trust-trophy-copy p {
-    margin-top: 20px;
-  }
-
-  .trust-trophy-image {
-    max-width: 360px;
-    max-height: 470px;
-    margin: 20px auto 0;
-  }
-
   .trust-slides,
   .trust-slide-track,
   .trust-slide {
     height: 560px;
-  }
-
-  .trust-awards {
-    margin-top: 42px;
-  }
-
-  .trust-award-card {
-    grid-template-columns: 1fr;
-    text-align: center;
-  }
-
-  .trust-award-logo {
-    width: 160px;
-    height: 120px;
-    margin: 0 auto;
-  }
-
-  .trust-award-logo-top {
-    width: 128px;
-    height: 96px;
-    margin: 0 auto 12px;
   }
 
   .course-card {
@@ -2651,10 +2596,6 @@ body[data-page="courses"] .page-hero h1 {
   .trust-slide-track,
   .trust-slide {
     height: 480px;
-  }
-
-  .trust-trophy-copy h3 {
-    font-size: 34px;
   }
 
 }

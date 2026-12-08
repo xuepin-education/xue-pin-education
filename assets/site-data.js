@@ -97,7 +97,7 @@ window.SITE_DATA = {
     {
       image: "assets/images/uploads/xp-top-awards.jpg",
       label: { zh: "Top Awards", en: "Top Awards" },
-      title: { zh: "四大奖项教育机构", en: "Four recognition highlights" }
+      title: { zh: "学品过往获奖记录", en: "XP Education's past awards" }
     },
     {
       image: "assets/images/uploads/xp-asean-records.jpg",
@@ -107,14 +107,18 @@ window.SITE_DATA = {
   ],
   trustShowcase: {
     autoplayMs: 2000,
-    label: { zh: "TOP AWARD", en: "TOP AWARD" },
-    headline: { zh: "唯一获得四大奖项的教育机构", en: "An Education Centre Recognised Across Four Award Platforms" },
+    label: "Recognition & Achievements",
+    headline: [
+      { zh: "唯一一间荣获", en: "The Only Centre with" },
+      { zh: "5大奖项", en: "Five Major Awards" },
+      { zh: "的教育机构", en: "in Education" }
+    ],
     description: {
-      zh: "以资料品质、教师培训与专业服务为坚持，让每份认可成为我们继续做好教育的责任。",
-      en: "We uphold learning-resource quality, teacher development and professional service, treating every recognition as a responsibility to keep improving education."
+      zh: "以教育培训、卓越品牌与资料品质为坚持，让每份荣誉成为继续做好教育的责任。",
+      en: "We uphold teacher development, brand excellence and the quality of our learning resources. Every award renews our responsibility to keep improving education."
     },
     trophyImage: "assets/images/trust/gold-trophy.png",
-    trophyAlt: { zh: "代表学品四大奖项认可的金色奖杯", en: "Gold trophy representing XP Education's four recognition highlights" },
+    archiveLabel: { zh: "过往获奖记录", en: "Past Award Highlights" },
     slides: [
       {
         image: "assets/images/trust/top-awards-overview.jpg",
@@ -151,7 +155,6 @@ window.SITE_DATA = {
       },
       {
         image: "assets/images/trust/top-award.jpg",
-        logoClass: "trust-award-logo-top",
         alt: { zh: "Asia Pacific TOP Award", en: "Asia Pacific TOP Award" },
         name: { zh: "TOP AWARD", en: "TOP AWARD" },
         headline: { zh: "全马最好服务", en: "Dedicated education service" },
@@ -161,6 +164,10 @@ window.SITE_DATA = {
         image: "assets/images/trust/golden-bull-award.png",
         alt: { zh: "金牛奖", en: "Golden Bull Award" },
         headline: { zh: "金牛奖", en: "Golden Bull Award" }
+      },
+      {
+        image: "assets/images/trust/sme100-awards.png",
+        alt: { zh: "SME100 Awards", en: "SME100 Awards" }
       }
     ]
   },
@@ -299,8 +306,8 @@ window.SITE_DATA = {
   ],
   trustCards: [
     {
-      title: { zh: "3 大奖项认可", en: "Three recognition highlights" },
-      text: { zh: "素材展示 ASEAN Records、Malaysia Book of Records 与 Asia Pacific TOP。", en: "Materials feature ASEAN Records, Malaysia Book of Records, and Asia Pacific TOP." }
+      title: { zh: "5 大奖项认可", en: "Five award recognitions" },
+      text: { zh: "马来西亚纪录大全、ASEAN Records、Asia Pacific TOP、金牛奖与 SME100 Awards。", en: "The Malaysia Book of Records, ASEAN Records, Asia Pacific TOP, Golden Bull Award and SME100 Awards." }
     },
     {
       title: { zh: "154 场培训", en: "154 training sessions" },

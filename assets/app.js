@@ -222,20 +222,28 @@
     if (!trophyTarget || !carouselTarget || !awardsTarget) return;
 
     trophyTarget.innerHTML = "";
-    const trophyCopy = create("div", "trust-trophy-copy");
-    trophyCopy.append(
-      create("span", "trust-award-kicker", text(data.trustShowcase.label)),
-      create("h3", "", text(data.trustShowcase.headline)),
-      create("p", "", text(data.trustShowcase.description))
+    const headline = create("h3", "trust-trophy-headline");
+    const headlineLines = data.trustShowcase.headline.map(text);
+    headline.setAttribute("aria-label", headlineLines.join(lang === "zh" ? "" : " "));
+    headline.append(
+      create("span", "", headlineLines[0]),
+      create("strong", "", headlineLines[1]),
+      create("span", "", headlineLines[2])
     );
     const trophyImage = create("img", "trust-trophy-image");
     trophyImage.src = data.trustShowcase.trophyImage;
-    trophyImage.alt = text(data.trustShowcase.trophyAlt);
+    trophyImage.alt = "";
     trophyImage.decoding = "async";
-    trophyTarget.append(trophyCopy, trophyImage);
+    trophyTarget.append(
+      create("p", "trust-award-kicker", text(data.trustShowcase.label)),
+      headline,
+      trophyImage,
+      create("p", "trust-trophy-description", text(data.trustShowcase.description))
+    );
 
     carouselTarget.innerHTML = "";
-    carouselTarget.setAttribute("aria-label", lang === "zh" ? "学品奖项图片轮播" : "XP Education awards gallery");
+    const archiveLabel = text(data.trustShowcase.archiveLabel);
+    carouselTarget.setAttribute("aria-label", archiveLabel);
     const slides = create("div", "trust-slides");
     const track = create("div", "trust-slide-track");
     const slideElements = [];
@@ -300,7 +308,7 @@
       track.append(slide);
     });
     slides.append(track);
-    carouselTarget.append(slides);
+    carouselTarget.append(create("h3", "trust-archive-title", archiveLabel), slides);
     slides.addEventListener("mouseenter", stopAutoplay);
     slides.addEventListener("mouseleave", startAutoplay);
     slides.addEventListener("focusin", stopAutoplay);
@@ -322,8 +330,8 @@
 
     awardsTarget.innerHTML = "";
     data.trustShowcase.awards.forEach((item) => {
-      const card = create("article", "trust-award-card");
-      const logo = create("figure", ["trust-award-logo", item.logoClass].filter(Boolean).join(" "));
+      const card = create("article", item.detail ? "trust-award-card trust-award-card-detail" : "trust-award-card");
+      const logo = create("figure", "trust-award-logo");
       const image = create("img", "");
       image.src = item.image;
       image.alt = text(item.alt);
